@@ -1,5 +1,11 @@
 # SuperRASP
 
+
+<p align="center">
+  <a href="https://github.com/dcg0/SuperRASP/actions/workflows/security.yml"><img src="https://github.com/dcg0/SuperRASP/actions/workflows/security.yml/badge.svg" alt="Security checks"></a>
+  <a href="https://github.com/dcg0/SuperRASP/security"><img src="https://img.shields.io/badge/security-policy-available-176b46" alt="Security policy available"></a>
+</p>
+
 ![Estado](https://img.shields.io/badge/estado-próximamente-d8e55b?style=flat-square)
 ![Plataforma](https://img.shields.io/badge/plataforma-Raspberry%20Pi-8fcf58?style=flat-square)
 ![Consumo](https://img.shields.io/badge/consumo-ultra%20bajo-697526?style=flat-square)
