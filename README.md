@@ -6,7 +6,7 @@
   <a href="https://github.com/dcg0/SuperRASP/security"><img src="https://img.shields.io/badge/security-policy%20missing-red?logo=github" alt="Security policy missing"></a>
 </p>
 
-![Estado](https://img.shields.io/badge/estado-próximamente-d8e55b?style=flat-square)
+![Estado](https://img.shields.io/badge/estado-pr%C3%B3ximamente-d8e55b?style=flat-square)
 ![Plataforma](https://img.shields.io/badge/plataforma-Raspberry%20Pi-8fcf58?style=flat-square)
 ![Consumo](https://img.shields.io/badge/consumo-ultra%20bajo-697526?style=flat-square)
 ![Marca](https://img.shields.io/badge/DC%20Laboratory-private%20cloud-202612?style=flat-square)
