@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/dcg0/SuperRASP/actions/workflows/security.yml"><img src="https://github.com/dcg0/SuperRASP/actions/workflows/security.yml/badge.svg" alt="Security checks"></a>
-  <a href="https://github.com/dcg0/SuperRASP/security"><img src="https://img.shields.io/badge/security-policy%20missing-red?logo=github" alt="Security policy missing"></a>
+  <img src="https://img.shields.io/badge/security-policy%20missing-red?logo=github" alt="Security policy missing">
 </p>
 
 ![Estado](https://img.shields.io/badge/estado-pr%C3%B3ximamente-d8e55b?style=flat-square)
