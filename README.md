@@ -121,3 +121,4 @@ La licencia se definirá junto con la primera versión pública del código y lo
 [Volver a la página del proyecto](https://dcg0.github.io/DC-laboratory/superrasp.html)
 
 [Ver DC Laboratory](https://dcg0.github.io/DC-laboratory/)
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
